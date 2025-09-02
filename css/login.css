@@ -61,7 +61,7 @@ body {
 .login-btn {
     padding: 8px 20px;
     background-color: var(--secondary-color);
-    color: var(--white);
+    color: white;
     border-radius: 50px;
     text-decoration: none;
     transition: var(--transition);
@@ -203,7 +203,7 @@ body {
     background: none;
     border: none;
     text-align: left;
-    cursor: pointer;
+    cursor: white;
     transition: var(--transition);
 }
 

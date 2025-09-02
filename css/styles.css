@@ -78,7 +78,7 @@ ul {
     color: var(--white);
 }
 
-.btn-login {
+.login-btn {
     padding: 8px 20px;
     background-color: var(--dark-color);
     color: var(--white);
@@ -86,7 +86,7 @@ ul {
     transition: var(--transition);
 }
 
-.btn-login:hover {
+.login-btn:hover {
     background-color: var(--secondary-color);
 }
 
@@ -172,8 +172,8 @@ ul {
 /* Login Button */
 .login-btn {
     padding: 8px 20px;
-    background-color: #3498db;
-    color: white;
+    background-color: #db3434;
+    color:blue;
     border-radius: 50px;
     font-weight: 500;
     transition: all 0.3s ease;
@@ -184,6 +184,7 @@ ul {
     background-color: #2980b9;
     transform: translateY(-2px);
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    color: white;
 }
 
 /* Profile Dropdown */
